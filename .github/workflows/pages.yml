@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "amazon-v3-patch.zip"
+      - "amazon-v4-lengkap.zip"
       - ".github/workflows/pages.yml"
   workflow_dispatch:
 
@@ -30,10 +30,10 @@ jobs:
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 
-      - name: Extract V3 game source
+      - name: Extract V4 game source
         run: |
           mkdir -p site
-          unzip -o amazon-v3-patch.zip -d site
+          unzip -o amazon-v4-lengkap.zip -d site
           test -f site/index.html
           test -f site/src/main.js
 
